@@ -1,0 +1,23 @@
+adapter_name: sa_adapter
+dataset_path: data/formatted/sa/merged
+lora:
+  lora_alpha: 16
+  lora_dropout: 0.05
+  r: 8
+max_sequence_length: 512
+task_name: sentiment_analysis
+training_args:
+  eval_steps: 100
+  eval_strategy: steps
+  gradient_accumulation_steps: 2
+  greater_is_better: false
+  learning_rate: 0.0002
+  load_best_model_at_end: true
+  logging_steps: 50
+  max_grad_norm: 1.0
+  metric_for_best_model: eval_loss
+  num_epochs: 3
+  per_device_train_batch_size: 4
+  save_steps: 100
+  warmup_ratio: 0.03
+  weight_decay: 0.01

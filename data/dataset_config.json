@@ -1,0 +1,107 @@
+{
+  "sa": {
+    "task_name": "Sentiment Analysis",
+    "datasets": {
+      "fpb": {
+        "hf_path": "ChanceFocus/en-fpb",
+        "description": "Financial Phrase Bank"
+      },
+      "fiqasa": {
+        "hf_path": "ChanceFocus/flare-fiqasa",
+        "description": "FiQA Sentiment Analysis"
+      }
+    },
+    "system_prompt": null,
+    "labels": [
+      "negative",
+      "neutral",
+      "positive"
+    ],
+    "max_length": 512,
+    "use_dynamic_system_prompt": true,
+    "system_prompt_delimiter": "Text:"
+  },
+  "hc": {
+    "task_name": "Headline Classification",
+    "datasets": {
+      "headlines": {
+        "hf_path": "ChanceFocus/flare-headlines",
+        "description": "Gold Headlines Classification"
+      }
+    },
+    "system_prompt": null,
+    "labels": [
+      "no",
+      "yes"
+    ],
+    "max_length": 128,
+    "use_dynamic_system_prompt": true,
+    "system_prompt_delimiter": "Text:"
+  },
+  "ner": {
+    "task_name": "Named Entity Recognition",
+    "datasets": {
+      "flare_ner": {
+        "hf_path": "TheFinAI/flare-ner",
+        "description": "FLARE NER Dataset"
+      }
+    },
+    "system_prompt": null,
+    "labels": [
+      "PER",
+      "ORG",
+      "LOC"
+    ],
+    "max_length": 1024,
+    "use_dynamic_system_prompt": true,
+    "system_prompt_delimiter": "Text:"
+  },
+  "qa": {
+    "task_name": "Question Answering",
+    "datasets": {
+      "finqa": {
+        "hf_path": "ChanceFocus/flare-finqa",
+        "description": "Financial Question Answering",
+        "is_conversational": false
+      },
+      "convfinqa": {
+        "hf_path": "ChanceFocus/flare-convfinqa",
+        "description": "Conversational FinQA",
+        "is_conversational": true
+      }
+    },
+    "system_prompt": null,
+    "labels": null,
+    "max_length": 2048,
+    "use_dynamic_system_prompt": true,
+    "conversational_config": {
+      "extract_system_from_query": true,
+      "system_delimiter": "Context:",
+      "conversation_marker": "Conversations:",
+      "question_marker": "Question:",
+      "parse_conversation_from_query": true
+    }
+  },
+  "smp": {
+    "task_name": "Stock Movement Prediction",
+    "datasets": {
+      "stock_cikm": {
+        "hf_path": "ChanceFocus/flare-sm-cikm",
+        "description": "Stock Movement (CIKM)"
+      },
+      "stock_bigdata": {
+        "hf_path": "TheFinAI/flare-sm-bigdata",
+        "description": "Stock Movement (BigData)"
+      }
+    },
+    "system_prompt": null,
+    "labels": [
+      "fall",
+      "rise"
+    ],
+    "max_length": 2048,
+    "max_samples_per_source": 10000,
+    "use_dynamic_system_prompt": true,
+    "system_prompt_delimiter": "Context:"
+  }
+}

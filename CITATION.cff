@@ -1,0 +1,33 @@
+cff-version: 1.2.0
+message: "If you use this code or these results, please cite the paper."
+title: "Efficient Quantized Low-Rank Adaptation of Large Language Models for Financial NLP on the FLARE Benchmark"
+authors:
+  - family-names: Djagba
+    given-names: Prudence
+    affiliation: Michigan State University
+  - family-names: Younoussi Saley
+    given-names: Abdel Kader
+    affiliation: African Institute for Mathematical Sciences, Rwanda
+  - family-names: Zeleke
+    given-names: Aklilu
+    affiliation: Michigan State University
+preferred-citation:
+  type: conference-paper
+  title: "Efficient Quantized Low-Rank Adaptation of Large Language Models for Financial NLP on the FLARE Benchmark"
+  authors:
+    - family-names: Djagba
+      given-names: Prudence
+    - family-names: Younoussi Saley
+      given-names: Abdel Kader
+    - family-names: Zeleke
+      given-names: Aklilu
+  conference:
+    name: "11th International Conference on Machine Learning Technologies (ICMLT 2026)"
+    city: Berlin
+  publisher:
+    name: IEEE
+  start: 242
+  end: 248
+  year: 2026
+  doi: 10.1109/ICMLT69916.2026.11689433
+license: MIT

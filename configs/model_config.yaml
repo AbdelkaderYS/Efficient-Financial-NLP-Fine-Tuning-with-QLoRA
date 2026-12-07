@@ -1,0 +1,15 @@
+lora_common:
+  bias: none
+  lora_dropout: 0.05
+  target_modules:
+  - q_proj
+  - v_proj
+  - k_proj
+  - o_proj
+  task_type: CAUSAL_LM
+model_name: meta-llama/Meta-Llama-3.1-8B-Instruct
+quantization:
+  bnb_4bit_compute_dtype: bfloat16
+  bnb_4bit_quant_type: nf4
+  bnb_4bit_use_double_quant: true
+  load_in_4bit: true
